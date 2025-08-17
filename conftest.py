@@ -15,6 +15,7 @@ url_with_additional = (
     "&status=completed&year=2010-2020"
 )
 
+
 headers = {
         "X-API-KEY": "***"
     }

@@ -39,7 +39,7 @@ def test_return_to_main_page(driver):
             f'Expected URL: {url_mane_page}, but got: {"current_url"}'
         )
 
-
+# не понимаю, что не так
 @allure.epic("Тестирование UI Кинопоиска")
 @allure.severity("blocker")
 @allure.title("Тестирование поисковой строки")
@@ -55,6 +55,7 @@ def test_search_string(driver):
         search_string.send_keys(Keys.ENTER)
     with allure.step("Найти поле результат"):
         result = driver.find_element(By.LINK_TEXT, 'Мстители')
+        # сравнение идет неправильно?
     with allure.step("Сравнить результат с запросом"):
         assert result == 'Мстители'
 
