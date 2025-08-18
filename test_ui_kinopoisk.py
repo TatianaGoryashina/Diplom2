@@ -42,7 +42,7 @@ def test_return_to_main_page(driver):
 # не понимаю, что не так
 @allure.epic("Тестирование UI Кинопоиска")
 @allure.severity("blocker")
-@allure.title("Тестирование поисковой строки")
+@allure.title("Успешный поиск по названию")
 def test_search_string(driver):
     with allure.step("Открыть главную страницу"):
         driver.get(url_mane_page)
@@ -54,10 +54,11 @@ def test_search_string(driver):
         search_string.send_keys("Мстители")
         search_string.send_keys(Keys.ENTER)
     with allure.step("Найти поле результат"):
-        result = driver.find_element(By.LINK_TEXT, 'Мстители')
-        # сравнение идет неправильно?
+        result = driver.find_element(By.CLASS_NAME, "search_results_topText")
+        text = result.text
     with allure.step("Сравнить результат с запросом"):
-        assert result == 'Мстители'
+        title = text.split('поиск:')[1].split('•')[0].strip()
+        assert title == 'Мстители'
 
 
 @allure.epic("Тестирование UI Кинопоиска")
