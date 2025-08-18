@@ -1,0 +1,6 @@
+pytest
+selenium
+webdriver-manager
+requests
+flake8
+allure-pytest
