@@ -5,13 +5,13 @@
 - [Структура](#структура)
 - [Инструкция по работе с тестами](#инструкция)
 - [Стек технологий](#стек-технологий)
-- [Установка библиотек](#установка-библиотек)
+
 
 ## Описание
-Тестирование основных функций сервиса Кинопоиск.
+Тестирование основных функций сервиса "Кинопоиск".
 
 Финальная работа по ручному тестированию: <https://skypro-gor.yonote.ru/doc/finalnyj-kursovoj-proekt-Nyam0VZ6Yc>
-Автотесты для сайта Кинопоиска: <https://github.com/TatianaGoryashina/Diplom2>
+Автотесты для сайта "Кинопоиск": <https://github.com/TatianaGoryashina/Diplom2>
 
 **Сайт:** [https://www.kinopoisk.ru/](https://www.kinopoisk.ru/)
 
@@ -42,7 +42,7 @@ test - тесты
 
 `conftest.py` - тестовые данные
 
-`allur-result` - создается автоматически и хранит результаты отчетов
+`requirements.txt` - зависимости
 
 ## Инструкция по работе с тестами
 
@@ -50,11 +50,11 @@ test - тесты
 
 **Запуск API тестов:**
 
-Команда `pytest test\test_api.py`
+Команда `pytest test_api_kinopoisk.py`
 
 **Запуск UI тестов:**
 
-Команда `pytest test\test_ui.py`
+Команда `pytest test_ui_kinopoisk.py`
 
 **Запуск всех тестов:**
 
