@@ -22,7 +22,7 @@ headers = {
 
 
 @pytest.fixture
-def driver():
+def driver(scope='module'):
     driver = webdriver.Chrome(
         service=ChromeService(ChromeDriverManager().install()))
     driver.implicitly_wait(50)
